@@ -1,0 +1,80 @@
+=== Module initialization ===
+Device creation: PASS
+Default capacity: PASS
+Device removal: PASS
+Custom capacity: PASS
+
+=== Test basic ===
+Basic read/write: PASS
+FIFO: PASS
+Device independence: PASS
+EOF: PASS
+lseek: PASS
+Wrap-around: PASS
+Write EFAULT: PASS
+Read EFAULT: PASS
+
+BASIC TEST: PASS
+Test basic: PASS
+
+=== Test blocking ===
+Blocking Read: BLOCKED as expected
+Blocking Read wakeup: PASS
+Blocking Write: BLOCKED as expected
+Blocking Write wakeup: PASS
+Blocking EOF: PASS
+Signal interrupt: PASS
+Write signal: PASS
+Atomic Write: PASS
+
+BLOCKING TEST: PASS
+Test blocking: PASS
+
+=== Test nonblock ===
+Non-blocking read: PASS
+Non-blocking EOF: PASS
+Non-blocking write: PASS
+Partial non-blocking write: PASS
+Non-blocking atomic write: PASS
+
+NONBLOCK TEST: PASS
+Test nonblock: PASS
+
+=== Test poll ===
+Poll empty: PASS
+Poll partial: PASS
+Poll full: PASS
+Poll reader wakeup: PASS
+Poll writer wakeup: PASS
+
+POLL TEST: PASS
+Test poll: PASS
+
+=== Test stress ===
+Writer 0: 1485721 blocks
+Writer 1: 1501322 blocks
+Writer 2: 1310222 blocks
+Writer 3: 1305524 blocks
+Reader 0: 1410081 blocks
+Reader 1: 1176673 blocks
+Reader 2: 1491247 blocks
+Reader 3: 1524788 blocks
+Total received: 5602789
+Duration: 60.00 seconds
+Total blocks: 5602789
+Missing blocks: 0
+Unexpected blocks: 0
+STRESS TEST: PASS
+Test stress: PASS
+
+=== Module in use ===
+rmmod: ERROR: Module sbpipe is in use
+Module protection: PASS
+
+=== Module cleanup ===
+Module cleanup: PASS
+
+=== Kernel log check ===
+Kernel log: PASS
+
+=== ALL TESTS PASSED ===
